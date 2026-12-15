@@ -1,0 +1,79 @@
+{
+  "target": "400 x dlog(GDPC1), annualised log growth in percent",
+  "sample": "1992Q2 .. 2026Q2",
+  "n_quarters": 137,
+  "oos_start": "2000Q1",
+  "evaluation": {
+    "first_quarter": "2000Q3",
+    "last_quarter": "2026Q2",
+    "n_quarters": 104,
+    "n_quarters_ex_covid": 100,
+    "sd_of_realised_ex_covid": 2.239
+  },
+  "n_features_by_horizon": {
+    "1": 22,
+    "2": 33,
+    "3": 33,
+    "4": 33
+  },
+  "spurious": {
+    "R2_level_on_level": 0.7651,
+    "t_stat_level_on_level": 21.0,
+    "durbin_watson_level": 0.028,
+    "R2_diff_on_diff": 0.7525,
+    "t_stat_diff_on_diff": 20.3,
+    "durbin_watson_diff": 1.968
+  },
+  "live": {
+    "target_quarter": "2026Q3",
+    "as_of": "2026-09-20",
+    "origin_has_passed": {
+      "horizon_2": true,
+      "horizon_3": false
+    },
+    "horizon_2": {
+      "mean": 2.51,
+      "rw": 1.47,
+      "ar1": 2.67,
+      "bridge_ols": 2.75,
+      "bridge_ridge": 4.94,
+      "factor": 3.96
+    },
+    "horizon_3": {
+      "mean": 2.51,
+      "rw": 1.47,
+      "ar1": 2.67,
+      "bridge_ols": 2.64,
+      "bridge_ridge": 4.32,
+      "factor": 3.45
+    },
+    "gdpnow_bea_units": 5.08,
+    "gdpnow_log_units": 4.95
+  },
+  "alt": {
+    "status": "done",
+    "n_quarters_evaluated": 22,
+    "sample_start": "2016Q3",
+    "correlation_with_growth": {
+      "wiki_Layoff": -0.405,
+      "wiki_Unemployment_benefits": -0.396,
+      "wiki_Recession": -0.26,
+      "wiki_Bankruptcy": -0.197,
+      "wiki_Unemployment": 0.034
+    },
+    "correlation_excluding_2020": {
+      "wiki_Layoff": -0.451,
+      "wiki_Unemployment_benefits": -0.393,
+      "wiki_Recession": -0.326,
+      "wiki_Bankruptcy": -0.098,
+      "wiki_Unemployment": -0.185
+    },
+    "RMSE_fred_only": 2.058,
+    "RMSE_fred_plus_wiki": 1.801,
+    "rel_RMSE": 0.875,
+    "ci_low": 0.673,
+    "ci_high": 1.006,
+    "DM_stat": -1.31,
+    "DM_p": 0.2034
+  }
+}

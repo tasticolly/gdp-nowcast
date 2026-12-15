@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+/data_cache/
+report/pg-*.png
+report/*.aux
+report/*.log
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+series,ADF stat,ADF p,ADF says,KPSS stat,KPSS p,KPSS says
+log GDPC1 (level),-1.537,0.5149,unit root,2.01,0.01,non stationary
+400 x dlog GDPC1 (growth),-13.495,0.0,stationary,0.257,0.1,stationary
+"growth, COVID quarters removed",-5.424,0.0,stationary,0.286,0.1,stationary
+residuals of level-on-level OLS,-1.041,0.738,unit root,1.03,0.01,non stationary

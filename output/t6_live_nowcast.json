@@ -1,0 +1,26 @@
+{
+  "target_quarter": "2026Q3",
+  "as_of": "2026-09-20",
+  "origin_has_passed": {
+    "horizon_2": true,
+    "horizon_3": false
+  },
+  "horizon_2": {
+    "mean": 2.51,
+    "rw": 1.47,
+    "ar1": 2.67,
+    "bridge_ols": 2.75,
+    "bridge_ridge": 4.94,
+    "factor": 3.96
+  },
+  "horizon_3": {
+    "mean": 2.51,
+    "rw": 1.47,
+    "ar1": 2.67,
+    "bridge_ols": 2.64,
+    "bridge_ridge": 4.32,
+    "factor": 3.45
+  },
+  "gdpnow_bea_units": 5.08,
+  "gdpnow_log_units": 4.95
+}

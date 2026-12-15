@@ -1,0 +1,8 @@
+{
+  "R2_level_on_level": 0.7651,
+  "t_stat_level_on_level": 21.0,
+  "durbin_watson_level": 0.028,
+  "R2_diff_on_diff": 0.7525,
+  "t_stat_diff_on_diff": 20.3,
+  "durbin_watson_diff": 1.968
+}

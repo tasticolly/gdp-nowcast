@@ -1,0 +1,26 @@
+{
+  "status": "done",
+  "n_quarters_evaluated": 22,
+  "sample_start": "2016Q3",
+  "correlation_with_growth": {
+    "wiki_Layoff": -0.405,
+    "wiki_Unemployment_benefits": -0.396,
+    "wiki_Recession": -0.26,
+    "wiki_Bankruptcy": -0.197,
+    "wiki_Unemployment": 0.034
+  },
+  "correlation_excluding_2020": {
+    "wiki_Layoff": -0.451,
+    "wiki_Unemployment_benefits": -0.393,
+    "wiki_Recession": -0.326,
+    "wiki_Bankruptcy": -0.098,
+    "wiki_Unemployment": -0.185
+  },
+  "RMSE_fred_only": 2.058,
+  "RMSE_fred_plus_wiki": 1.801,
+  "rel_RMSE": 0.875,
+  "ci_low": 0.673,
+  "ci_high": 1.006,
+  "DM_stat": -1.31,
+  "DM_p": 0.2034
+}
